@@ -1,0 +1,21 @@
+go 1.24.0
+
+toolchain go1.24.7
+
+use (
+	./auth
+	./braipfilter
+	./cache
+	./command
+	./cron
+	./eventbus
+	./gohorizon
+	./hashid
+	./health
+	./log
+	./queue
+	./schedule
+	./sentrymiddleware
+	./statemachine
+	./trace
+)
